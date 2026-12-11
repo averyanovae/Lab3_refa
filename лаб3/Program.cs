@@ -2,24 +2,26 @@
 {
     static void Main(string[] args)
     {
-        Team teamA = new Team { Name = "Спартак" };
-        Team teamB = new Team { Name = "Зенит" };
+        Team teamA = TeamFactory.CreateTeam("Спартак");
+        Team teamB = TeamFactory.CreateTeam("Зенит");
 
-        teamA.AddPlayer(new Player
-        {
-            Name = "Иван Иванов",
-            Age = 28,
-            Height = 1.85,
-            Weight = 80
-        });
+        teamA.AddPlayer(
+            TeamFactory.CreatePlayer(
+                "Иван Иванов",
+                28,
+                1.85,
+                80
+            )
+        );
 
-        teamB.AddPlayer(new Player
-        {
-            Name = "Алексей Петров",
-            Age = 30,
-            Height = 1.80,
-            Weight = 75
-        });
+        teamB.AddPlayer(
+            TeamFactory.CreatePlayer(
+                "Алексей Петров",
+                30,
+                1.80,
+                75
+            )
+        );     
 
         Match match = new Match()
         {
