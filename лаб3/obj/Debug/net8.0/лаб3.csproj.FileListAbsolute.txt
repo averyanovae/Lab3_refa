@@ -1,0 +1,14 @@
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\bin\Debug\net8.0\лаб3.exe
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\bin\Debug\net8.0\лаб3.deps.json
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\bin\Debug\net8.0\лаб3.runtimeconfig.json
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\bin\Debug\net8.0\лаб3.dll
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\bin\Debug\net8.0\лаб3.pdb
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.AssemblyInfoInputs.cache
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.AssemblyInfo.cs
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.csproj.CoreCompileInputs.cache
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.dll
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\refint\лаб3.dll
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.pdb
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.genruntimeconfig.cache
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\ref\лаб3.dll

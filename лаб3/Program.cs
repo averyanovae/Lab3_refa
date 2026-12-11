@@ -1,0 +1,112 @@
+﻿class Program
+{
+    static void Main(string[] args)
+    {
+        Team teamA = new Team { Name = "Спартак" };
+        Team teamB = new Team { Name = "Зенит" };
+
+        teamA.AddPlayer(new Player
+        {
+            Name = "Иван Иванов",
+            Age = 28,
+            Height = 1.85,
+            Weight = 80
+        });
+
+        teamB.AddPlayer(new Player
+        {
+            Name = "Алексей Петров",
+            Age = 30,
+            Height = 1.80,
+            Weight = 75
+        });
+
+        Match match = new Match()
+        {
+            Date = new DateTime(),
+            HomeTeam = teamA,
+            AwayTeam = teamB
+        };
+
+        match.PlayMatch();
+        match.PrintScore();
+
+        CheckTeamPerformance(
+            teamA.Wins,
+            teamA.Losses,
+            teamA.Draws
+        );
+
+        RunDetailedReport(
+            match.Date,
+            match.HomeTeam,
+            match.AwayTeam,
+            match.HomeGoals,
+            match.AwayGoals
+        );
+
+        ProgramHelper.LogResult(
+            true,
+            teamA.Name,
+            match.HomeGoals,
+            match.AwayGoals
+        );
+
+        ProgramHelper.LogResult(
+            false,
+            teamB.Name,
+            match.AwayGoals,
+            match.HomeGoals
+        );
+    }
+
+    static void CheckTeamPerformance(int wins, int losses, int draws)
+    {
+        if (wins + losses + draws == 0)
+        {
+            Console.WriteLine("Нет матчей");
+            return;
+        }
+
+        float winPercentage =
+            ((float)wins / (wins + losses)) * 100f;
+
+        switch ((int)Math.Round(winPercentage))
+        {
+            case var x when x >= 70:
+                Console.WriteLine(
+                    "Высокая производительность команды."
+                );
+                break;
+
+            case var y when y >= 50 && y <= 69:
+                Console.WriteLine(
+                    "Средняя производительность команды."
+                );
+                break;
+
+            default:
+                Console.WriteLine(
+                    "Низкая производительность команды."
+                );
+                break;
+        }
+    }
+
+    static void RunDetailedReport(
+        DateTime dateOfMatch,
+        Team homeTeam,
+        Team awayTeam,
+        int homeGoals,
+        int awayGoals)
+    {
+        Console.WriteLine(
+            $"Отчет о матче {homeTeam.Name} против " +
+            $"{awayTeam.Name} ({dateOfMatch.ToShortDateString()}):\n" +
+            $"{homeTeam.Name} забили {homeGoals}, " +
+            $"пропустили {awayGoals}.\n" +
+            $"{awayTeam.Name} забили {awayGoals}, " +
+            $"пропустили {homeGoals}."
+        );
+    }
+}
