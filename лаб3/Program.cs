@@ -102,11 +102,16 @@
     {
         Console.WriteLine(
             $"Отчет о матче {homeTeam.Name} против " +
-            $"{awayTeam.Name} ({dateOfMatch.ToShortDateString()}):\n" +
-            $"{homeTeam.Name} забили {homeGoals}, " +
-            $"пропустили {awayGoals}.\n" +
-            $"{awayTeam.Name} забили {awayGoals}, " +
-            $"пропустили {homeGoals}."
+            $"{awayTeam.Name} ({dateOfMatch.ToShortDateString()}):"
+        );
+
+        PrintTeamResult(homeTeam.Name, homeGoals, awayGoals);
+        PrintTeamResult(awayTeam.Name, awayGoals, homeGoals);
+    }
+    static void PrintTeamResult(string teamName, int goalsFor, int goalsAgainst)
+    {
+        Console.WriteLine(
+            $"{teamName} забили {goalsFor}, пропустили {goalsAgainst}."
         );
     }
 }
