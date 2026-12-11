@@ -12,3 +12,4 @@ C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\refint\л
 C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.pdb
 C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.genruntimeconfig.cache
 C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\ref\лаб3.dll
+C:\Users\Катюня\Desktop\Отп2\лаб3\лаб3\obj\Debug\net8.0\лаб3.sourcelink.json

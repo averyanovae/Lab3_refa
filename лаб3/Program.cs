@@ -71,24 +71,24 @@
         float winPercentage =
             ((float)wins / (wins + losses)) * 100f;
 
+        ShowPerformance(winPercentage);
+
+    }
+
+    static void ShowPerformance(float winPercentage)
+    {
         switch ((int)Math.Round(winPercentage))
         {
             case var x when x >= 70:
-                Console.WriteLine(
-                    "Высокая производительность команды."
-                );
+                Console.WriteLine("Высокая производительность команды.");
                 break;
 
             case var y when y >= 50 && y <= 69:
-                Console.WriteLine(
-                    "Средняя производительность команды."
-                );
+                Console.WriteLine("Средняя производительность команды.");
                 break;
 
             default:
-                Console.WriteLine(
-                    "Низкая производительность команды."
-                );
+                Console.WriteLine("Низкая производительность команды.");
                 break;
         }
     }
