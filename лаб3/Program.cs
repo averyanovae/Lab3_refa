@@ -31,13 +31,13 @@
         match.PlayMatch();
         match.PrintScore();
 
-        CheckTeamPerformance(
+        ShowTeamPerformance(
             teamA.Wins,
             teamA.Losses,
             teamA.Draws
         );
 
-        RunDetailedReport(
+        PrintMatchReport(
             match.Date,
             match.HomeTeam,
             match.AwayTeam,
@@ -45,14 +45,14 @@
             match.AwayGoals
         );
 
-        ProgramHelper.LogResult(
+        TeamResultHelper.PrintTeamResult(
             true,
             teamA.Name,
             match.HomeGoals,
             match.AwayGoals
         );
 
-        ProgramHelper.LogResult(
+        TeamResultHelper.PrintTeamResult(
             false,
             teamB.Name,
             match.AwayGoals,
@@ -60,7 +60,7 @@
         );
     }
 
-    static void CheckTeamPerformance(int wins, int losses, int draws)
+    static void ShowTeamPerformance(int wins, int losses, int draws)
     {
         if (wins + losses + draws == 0)
         {
@@ -93,7 +93,7 @@
         }
     }
 
-    static void RunDetailedReport(
+    static void PrintMatchReport(
         DateTime dateOfMatch,
         Team homeTeam,
         Team awayTeam,

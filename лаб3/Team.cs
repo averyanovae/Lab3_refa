@@ -1,6 +1,6 @@
 ﻿class Team
 {
-    private List<Player> players = new List<Player>();
+    private List<Player> teamPlayers = new List<Player>();
 
     public string Name { get; set; }
     public int MatchesPlayed { get; set; }
@@ -12,25 +12,25 @@
 
     public void AddPlayer(Player player)
     {
-        players.Add(player);
+        teamPlayers.Add(player);
     }
 
     public void RemovePlayer(string name)
     {
-        var foundPlayer = players.Find(p => p.Name.Equals(name));
+        var playerToRemove = teamPlayers.Find(p => p.Name.Equals(name));
 
-        if (foundPlayer != null)
-            players.Remove(foundPlayer);
+        if (playerToRemove != null)
+            teamPlayers.Remove(playerToRemove);
     }
 
-    public void UpdateResults(int goalsFor, int goalsAgainst)
+    public void UpdateResults(int scoredGoals, int concededGoals)
     {
-        GoalsScored += goalsFor;
-        GoalsConceded += goalsAgainst;
+        GoalsScored += scoredGoals;
+        GoalsConceded += concededGoals;
 
-        if (goalsFor > goalsAgainst)
+        if (scoredGoals > concededGoals)
             Wins++;
-        else if (goalsFor < goalsAgainst)
+        else if (scoredGoals < concededGoals)
             Losses++;
         else
             Draws++;

@@ -1,6 +1,6 @@
-﻿static class ProgramHelper
+﻿static class TeamResultHelper
 {
-    public static void LogResult(bool isWinningTeam, string teamName, int goalsFor, int goalsAgainst)
+    public static void PrintTeamResult(bool isWinningTeam, string teamName, int goalsFor, int goalsAgainst)
     {
         if (isWinningTeam)
             Console.WriteLine("Команда победила!");
