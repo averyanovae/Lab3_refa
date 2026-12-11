@@ -77,20 +77,24 @@
 
     static void ShowPerformance(float winPercentage)
     {
-        switch ((int)Math.Round(winPercentage))
+        int roundedPercentage = (int)Math.Round(winPercentage);
+
+        PerformanceLevel performance;
+
+        if (roundedPercentage >= 70)
         {
-            case var x when x >= 70:
-                Console.WriteLine("Высокая производительность команды.");
-                break;
-
-            case var y when y >= 50 && y <= 69:
-                Console.WriteLine("Средняя производительность команды.");
-                break;
-
-            default:
-                Console.WriteLine("Низкая производительность команды.");
-                break;
+            performance = new HighPerformance();
         }
+        else if (roundedPercentage >= 50)
+        {
+            performance = new MediumPerformance();
+        }
+        else
+        {
+            performance = new LowPerformance();
+        }
+
+        performance.Show();
     }
 
     static void PrintMatchReport(
